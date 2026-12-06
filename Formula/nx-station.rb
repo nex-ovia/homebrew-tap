@@ -8,12 +8,12 @@ class NxStation < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nex-ovia/nx-station/releases/download/v0.1.3/nx-station_0.1.3_darwin_arm64.tar.gz"
-      sha256 "729f614866edd9906f4685e5bef282f755378f0d76298f086814ec8ba1262327"
+      url "https://github.com/nex-ovia/nx-station/releases/download/v0.1.4/nx-station_0.1.4_darwin_arm64.tar.gz"
+      sha256 "cf45afe9887ccac1c8b4bfb36a67c0537ba7e0cfaf8a53846a646183450b7877"
     end
     on_intel do
-      url "https://github.com/nex-ovia/nx-station/releases/download/v0.1.3/nx-station_0.1.3_darwin_amd64.tar.gz"
-      sha256 "0428a4d6d8fde1254dd0f8bc5bbe6eac43b7d43828a1ec2873f0b9685810e0ae"
+      url "https://github.com/nex-ovia/nx-station/releases/download/v0.1.4/nx-station_0.1.4_darwin_amd64.tar.gz"
+      sha256 "74531178c00e20e29ee3fb69f13f753d96d6c086354057018d03c65579829928"
     end
   end
 
