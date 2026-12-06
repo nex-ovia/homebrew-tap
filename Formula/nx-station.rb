@@ -5,15 +5,16 @@ class NxStation < Formula
 
   depends_on :macos
   depends_on "tmux"
+  depends_on "gitleaks"
 
   on_macos do
     on_arm do
-      url "https://github.com/nex-ovia/nx-station/releases/download/v0.1.4/nx-station_0.1.4_darwin_arm64.tar.gz"
-      sha256 "cf45afe9887ccac1c8b4bfb36a67c0537ba7e0cfaf8a53846a646183450b7877"
+      url "https://github.com/nex-ovia/nx-station/releases/download/v0.2.0/nx-station_0.2.0_darwin_arm64.tar.gz"
+      sha256 "ea48680d230a31f9c72b5014344da0305beaf2a4547f65779ae35c102029fbe4"
     end
     on_intel do
-      url "https://github.com/nex-ovia/nx-station/releases/download/v0.1.4/nx-station_0.1.4_darwin_amd64.tar.gz"
-      sha256 "74531178c00e20e29ee3fb69f13f753d96d6c086354057018d03c65579829928"
+      url "https://github.com/nex-ovia/nx-station/releases/download/v0.2.0/nx-station_0.2.0_darwin_amd64.tar.gz"
+      sha256 "3684ec78b72a0ce8d66cd9ef28e3ebd92e014da42dabc1350adb85789b46a694"
     end
   end
 
