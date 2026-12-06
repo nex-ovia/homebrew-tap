@@ -1,7 +1,6 @@
 class NxStation < Formula
-  desc "Keep Claude Code Remote Control servers up per folder, startable from phone and web"
+  desc "Keep Claude Code Remote Control servers up per folder, for phone and web"
   homepage "https://github.com/nex-ovia/nx-station"
-  version "0.1.0"
   license "Apache-2.0"
 
   depends_on :macos
@@ -9,12 +8,12 @@ class NxStation < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nex-ovia/nx-station/releases/download/v#{version}/nx-station_#{version}_darwin_arm64.tar.gz"
-      sha256 "e302fc0c619f636e419bc05c4e6ad69f0d8c4addccd0b013fa9493875de8fc63"
+      url "https://github.com/nex-ovia/nx-station/releases/download/v0.1.1/nx-station_0.1.1_darwin_arm64.tar.gz"
+      sha256 "ad7c7b371d55b7c372b03fd77d72c1699ddf9be356361e5c4a60dcb84b4604df"
     end
     on_intel do
-      url "https://github.com/nex-ovia/nx-station/releases/download/v#{version}/nx-station_#{version}_darwin_amd64.tar.gz"
-      sha256 "8b6fd061d17bb4641a5a088a755c05263e9f7d670b159b0a496d75420ea0f78a"
+      url "https://github.com/nex-ovia/nx-station/releases/download/v0.1.1/nx-station_0.1.1_darwin_amd64.tar.gz"
+      sha256 "c25783bf5ab3a4395068ef905bff67167941fc4bb75cc3b5150fae31de9341b9"
     end
   end
 
